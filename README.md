@@ -2,6 +2,7 @@
 ## �� Python Snippets
 - [Loops in Python](loops.py)
 - [Recursion Example](recursion.py)
+- [DSA](dsa.py)
 ## ☕ Java Snippets
 - [OOP Demo](OOPDemo.java)
 - [Sorting Techniques](Sorting.java)
